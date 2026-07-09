@@ -1,0 +1,9 @@
+sentence-transformers
+faiss-cpu
+pdfplumber
+pandas
+openpyxl
+xlrd
+pyarrow
+requests
+numpy
